@@ -12,8 +12,8 @@ Cette [[ontologies|https://github.com/codjo/codjo-ontology]] définit un produit
 
 ## Mise en place
 
-* [[Intégration|Mise en place de codjo-ontology]] dans un projet
-* [[Utilisation|Utilisation de codjo-ontology]] de la librairie
+* Intégration dans un projet
+* Utilisation de la librairie
 
 ## Utilisation avancée
 
